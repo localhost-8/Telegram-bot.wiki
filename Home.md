@@ -1,4 +1,4 @@
-# Welcome to the Telegram-bot wiki!
+# Welcome to the BOT wiki!
 <p> To run this bot you will need: </p>
 <html>
   <body>
